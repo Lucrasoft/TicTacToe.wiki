@@ -48,4 +48,43 @@ Hier is dus duidelijk dat speler 2 gewonnen heeft.
 
 ## Game Moves
 
+De game moves is een string van 81 karakters, waarbij elk karakter een eigen plekje heeft op het bord.
+Een karakter kan 2 verschillende waardes hebben:
+
+- N = dit is voor jouw beurt **geen **geldige zet
+- Y = dit is voor jouw beurt **wel ** een geldige zet
+
+Een voorbeeld game moves is:
+`NYYYYYYYYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN`
+
+De game moves is op te delen in 9 vlakken, namelijk voor elk hoofdvlak 9 verschillende posities:
+
+`NYYYYYYYY|NNNNNNNNN|NNNNNNNNN|NNNNNNNNN|NNNNNNNNN|NNNNNNNNN|NNNNNNNNN|NNNNNNNNN|NNNNNNNNN`
+
+Deze vlakken worden in de bovenstaande volgorde geplaatst op het speelveld:
+
+- Linksboven = 1
+- Linksmidden = 2
+- Linksonder = 3
+- Middenboven = 4
+- etc
+
+Per hoofdvlak geld hetzelfde systeem. Hiermee kunnen de kleine vlakjes ingevuld worden.
+Als we het eerste vlak (1) invullen met bovenstaande game moves krijgen we:
+
+| **N** | **Y** | **Y** |
+|:-----:|:-----:|:-----:|
+| **Y** | **Y** | **Y** |
+| **Y** | **Y** | **Y** |
+
+Uit deze game moves kunnen we opmaken dat we alleen vakjes mogen inkleuren in het linker boven vlak.
+
 ## Game Result
+
+Aan het einde van een game wordt een resultaat teruggestuurd. Deze is te herkennen aan het feit dat het altijd 1 karakter is:
+
+- 1 = de server heeft de game gewonnen
+- 2 = de player heeft dit potje gewonnen
+- 3 = de game is geëindigd in een gelijkspel
+
+Aan het einde van een game kan er geen game state of game moves opgevraagd worden. Hiervoor zal eerst een nieuwe game aangemaakt moeten worden
