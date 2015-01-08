@@ -1,5 +1,5 @@
 ## Game
-Na het starten van de service zijn alle API methodes bereikbaar onder: http://localhost:9091/game/
+Na het starten van de service zijn alle API methodes bereikbaar onder: http://lucratictactoe.cloudapp.net/game/
 
 De Game API kent de volgende methodes:
 
@@ -22,4 +22,14 @@ De Game API kent de volgende methodes:
 
 ## Stats
 
-Tijdens de game kunnen de resultaten van de statistieken ingezien worden onder: http://localhost:9091/stats/
+Tijdens de game kunnen de resultaten van de statistieken ingezien worden onder: http://lucratictactoe.cloudapp.net/stats/
+
+## Zelf de server draaien
+
+Je kan tijdens het ontwikkelen ook zelf de server draaien. Hierdoor publiceer je niet direct de resultaten van je awesome engine ;)
+
+1. Download de server [hier](http://lucratictactoe.cloudapp.net/quine/)
+2. Unzip alles uit de map naar de gewenste locatie
+3. Run TicTacToeServer.exe als administrator
+
+Met de eigen server kun je ook een eigen server implementatie maken. Clone hiervoor het project en maak een eigen IPlayerEngine. Bouw daar een DLL van en zet die naast de server exe. In de config file (TicTacToeServer.exe.config) kun je de gebruikte server engine aanpassen.
