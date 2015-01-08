@@ -2,6 +2,8 @@
 Een variant van boter kaas en eieren, maar waar echt wat meer diepgang in zit.
 Bijgevoegd de spelregels van het spel. Vraag me gerust als iets niet duidelijk is. 
 
+De spelregels vind je [hier](https://github.com/Lucrasoft/TicTacToe/raw/master/doc/RecursiefBoterKaasEieren.pdf)
+
 Je doel is om het spel te implementeren. 
 Je moet als persoon het spel kunnen spelen, de regels moeten gevolgd worden, en er moet tenminste eenvoudige computerspeler in zitten.
 Maar tegelijk moet je proberen om een of meerdere van de volgende competities te winnen :
