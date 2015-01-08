@@ -1,5 +1,6 @@
 ## Algemeen
 Na het starten van de service zijn alle API methodes bereikbaar onder: http://localhost:9091/game/
+
 De Game API kent de volgende methodes:
 
 - register
