@@ -20,6 +20,10 @@ De Game API kent de volgende methodes:
    * Parameter: cellRow (int)
    * Voert jouw move uit (wanneer legaal). De server zal daarna direct de volgende move uitvoeren. Als het spel nog niet afgelopen is wordt de nieuwe game state terug gestuurd. Anders wordt het resultaat teruggestuurd (zie [game result](https://github.com/Lucrasoft/TicTacToe/wiki/API-Results#game-result))
 
+De methodes zijn aan te roepen als gewone HTTP request. Een voorbeeld van een aanroep van de 'register' methode is : 
+    http://lucratictactoe.cloudapp.net/game/register?name=testengine
+
+
 ## Stats
 
 Tijdens de game kunnen de resultaten van de statistieken ingezien worden onder: http://lucratictactoe.cloudapp.net/stats/
