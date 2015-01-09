@@ -72,6 +72,9 @@ De vertaling van de index van de gamestate naar deze column row is in pseudocode
 
 ## Game Moves
 
+Deze functie is optioneel. Je hoeft hem niet te gebruiken. 
+Je kan zelf ook de valide moves uitzoeken.
+
 De game moves is een string van 81 karakters, waarbij elk karakter een eigen plekje heeft op het bord.
 Een karakter kan 2 verschillende waardes hebben:
 
