@@ -78,8 +78,8 @@ Je kan zelf ook de valide moves uitzoeken.
 De game moves is een string van 81 karakters, waarbij elk karakter een eigen plekje heeft op het bord.
 Een karakter kan 2 verschillende waardes hebben:
 
-- N = dit is voor jouw beurt **geen **geldige zet
-- Y = dit is voor jouw beurt **wel ** een geldige zet
+- N = dit is voor jouw beurt **geen** geldige zet
+- Y = dit is voor jouw beurt **wel** een geldige zet
 
 Een voorbeeld game moves is:
 `NYYYYYYYYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN`
