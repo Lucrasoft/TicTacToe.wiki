@@ -46,6 +46,30 @@ Als we het eerste vlak (1) invullen met bovenstaande game state krijgen we:
 
 Hier is dus duidelijk dat speler 2 gewonnen heeft.
 
+#### Van GameState Index naar column/row presentatie
+
+Beschouw de Gamestate als array van 81 items, 0-based index. 
+Het kan zijn dat je het makkelijker vind om het spel te zien als een multidimensionele array zoals : [col][row][col][row]
+ 
+Met daarin de eerst [col][row] om een bepaald TicTacToe board te vinden , en de tweede [col][row] combi om daarin het vakje te vinden.
+
+En bepaald hokje is dan te benaderen via
+BoardColum  van 0..2
+BoardRow    van 0..2
+en daarbinnen dan 
+CellColumn van 0..2
+CellRow van 0..2
+
+Nu had je dat vast zelf kunnen vinden, maar we maken het jullie graag makkelijk.
+De vertaling van de index van de gamestate naar deze column row is in pseudocode :
+
+    BoardColumn = (index div 9) div 3
+    BoardRow    = (index div 9) mod 3
+    CellColumn  = (index mod 9) div 3
+    CellRow     = (index mod 9) mod 3
+
+
+
 ## Game Moves
 
 De game moves is een string van 81 karakters, waarbij elk karakter een eigen plekje heeft op het bord.
