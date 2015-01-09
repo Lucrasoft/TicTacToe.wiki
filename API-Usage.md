@@ -31,7 +31,7 @@ Tijdens de game kunnen de resultaten van de statistieken ingezien worden onder: 
 
 ## Zelf de server draaien
 
-Je kan tijdens het ontwikkelen ook zelf de server draaien. Hierdoor publiceer je niet direct de resultaten van je awesome engine ;)
+Je kan tijdens het ontwikkelen ook zelf de server draaien. Hierdoor publiceer je niet direct de resultaten van je awesome engine ;) Voor het draaien van de server heb je minimaal .NET 4.5 nodig.
 
 1. Download de server [hier](http://lucratictactoe.cloudapp.net/quine/)
 2. Unzip alles uit de map naar de gewenste locatie
