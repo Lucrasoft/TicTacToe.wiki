@@ -108,10 +108,12 @@ Uit deze game moves kunnen we opmaken dat we alleen vakjes mogen inkleuren in he
 
 ## Game Result
 
-Aan het einde van een game wordt een resultaat teruggestuurd. Deze is te herkennen aan het feit dat het altijd 1 karakter is:
+Aan het einde van een game wordt een resultaat teruggestuurd. Het einde van de game is te herkennen aan het feit dat het resultaat uit 82 karakters bestaat:
+
+- De eerste 81 karakters is de game state zoals deze op de server bekend is.
+
+Het laatste karakter geeft het resultaat van van de game weer:
 
 - 1 = de server heeft de game gewonnen
 - 2 = de player heeft dit potje gewonnen
 - 3 = de game is geëindigd in een gelijkspel
-
-Aan het einde van een game kan er geen game state of game moves opgevraagd worden. Hiervoor zal eerst een nieuwe game aangemaakt moeten worden
